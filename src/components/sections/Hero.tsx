@@ -10,7 +10,7 @@ const useTypingAnimation = (
   words: string[],
   typingSpeed = 100,
   deletingSpeed = 60,
-  pauseTime = 1500
+  pauseTime = 1600
 ) => {
   const [text, setText] = useState("");
   const [wordIndex, setWordIndex] = useState(0);
