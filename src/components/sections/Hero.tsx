@@ -2,9 +2,9 @@ import { motion } from "framer-motion";
 import { ArrowDown, FileDown, Mail } from "lucide-react";
 import { useEffect, useState } from "react";
 import { CloudNetworkBackground } from "../CloudNetworkBackdroud";
-import profileImg from "@/assets/profile.jpg";
+import profileImg from "../../assets/Profile.jpeg";
 
-const roles = ["Cloud Engineer", "DevOps Enthusiast", "AWS Specialist", "Business Associate"];
+const roles = ["Cloud Engineer", "DevOps Enthusiast", "AWS Specialist", "DSC Associate"];
 
 const useTypingAnimation = (
   words: string[],
@@ -105,7 +105,7 @@ export const Hero = () => {
           {/* Status */}
           <div className="mb-4 sm:mb-6">
             <span className="font-mono text-xs sm:text-sm px-3 py-1.5 sm:px-4 sm:py-2 rounded-full glass border border-primary/30 text-primary">
-              Available for opportunities
+              PV publishing Ops @ Amazon
             </span>
           </div>
 
@@ -143,7 +143,7 @@ export const Hero = () => {
           </a>
 
           <a
-            href="https://drive.google.com/file/d/11KDJIO_dX6ziW-oIy-vIuPh1ZFST7okd/view?usp=sharing"
+            href="https://drive.google.com/file/d/1Pldq_f0ivnEs9jDQc_2Ff5g9_Lu48bho/view?usp=drivesdk"
             className="glass px-6 py-3 rounded-lg font-medium text-sm flex items-center gap-2 w-full sm:w-auto justify-center"
           >
             <FileDown size={16} /> View Resume
