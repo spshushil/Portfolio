@@ -29,7 +29,7 @@ const projects = [
   title: "GMVKM Trust Web Application",
   desc: "Developed a full-stack web application for managing trust activities and member data. Implemented features like member management (add, edit, delete), responsive UI, and efficient backend integration for seamless data handling.",
   tech: ["React.js", "Node.js", "MongoDB", "REST API", "Admin Panel", "Vercel"],
-  link: "https://gym-mvkm-trust.vercel.app/"
+  link: "https://gudiyathamskytrust.vercel.app/"
 }
 ];
 
