@@ -2,7 +2,7 @@ import { motion } from "framer-motion";
 import { ArrowDown, FileDown, Mail } from "lucide-react";
 import { useEffect, useState } from "react";
 import { CloudNetworkBackground } from "../CloudNetworkBackdroud";
-import profileImg from "../../assets/Profile.jpeg";
+import profileImg from "../../assets/profile.jpeg";
 
 const roles = ["Cloud Engineer", "DevOps Enthusiast", "AWS Specialist", "DSC Associate"];
 
